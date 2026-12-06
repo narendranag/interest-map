@@ -1,21 +1,21 @@
 {
-  "last_run": "2026-12-05T18:20:11.609085Z",
+  "last_run": "2026-12-06T00:32:03.651424Z",
   "status": "success",
   "sources": {
     "wikipedia": {
-      "rows": 8280,
+      "rows": 8188,
       "status": "ok"
     },
     "espn_games": {
-      "rows": 2719,
+      "rows": 2711,
       "status": "ok"
     },
     "news": {
-      "rows": 8354,
+      "rows": 8315,
       "status": "ok"
     },
     "attendance": {
-      "rows": 1205,
+      "rows": 1195,
       "status": "ok"
     },
     "tickets": {
