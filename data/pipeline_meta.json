@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-11T09:06:09.056765Z",
+  "last_run": "2026-12-12T05:22:16.843828Z",
   "status": "success",
   "sources": {
     "wikipedia": {
@@ -7,7 +7,7 @@
       "status": "ok"
     },
     "espn_games": {
-      "rows": 2769,
+      "rows": 2765,
       "status": "ok"
     },
     "news": {
@@ -15,7 +15,7 @@
       "status": "ok"
     },
     "attendance": {
-      "rows": 1210,
+      "rows": 1199,
       "status": "ok"
     },
     "tickets": {
