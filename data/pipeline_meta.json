@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-20T12:19:58.717161Z",
+  "last_run": "2026-12-20T18:29:25.927929Z",
   "status": "success",
   "sources": {
     "wikipedia": {
@@ -15,7 +15,7 @@
       "status": "ok"
     },
     "attendance": {
-      "rows": 1211,
+      "rows": 1212,
       "status": "ok"
     },
     "tickets": {
